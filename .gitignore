@@ -1,0 +1,34 @@
+
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files (jangan commit API keys, DB password, dll.)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Coverage (kalau pakai testing)
+coverage/
+.nyc_output/
+
+# Build outputs
+dist/
+build/
+tmp/
+.cache/
+
