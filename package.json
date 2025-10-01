@@ -1,0 +1,23 @@
+{
+  "name": "kasirku-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kasirku express mongo.db backend",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alduraimron/kasirku-backend.git"
+  },
+  "author": "alduraimron",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alduraimron/kasirku-backend/issues"
+  },
+  "homepage": "https://github.com/alduraimron/kasirku-backend#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
