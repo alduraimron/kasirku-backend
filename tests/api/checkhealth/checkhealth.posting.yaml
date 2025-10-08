@@ -1,0 +1,4 @@
+name: checkhealth
+description: |-
+  check health server
+url: http://localhost:3000/health
